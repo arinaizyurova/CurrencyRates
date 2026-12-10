@@ -1,0 +1,40 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f4f6fa; color: #263247; font-family: Arial, sans-serif; }
+.container { max-width: 1240px; margin: 0 auto; padding: 45px 28px; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 30px; }
+.logo { display: grid; place-items: center; width: 60px; height: 60px; border-radius: 18px; background: #5068ce; color: white; font-size: 34px; }
+.subtitle { color: #73809b; font-size: 11px; letter-spacing: 2px; margin: 0 0 6px; }
+h1 { font-size: 32px; margin: 0; }
+.refresh { margin-left: auto; padding: 13px 20px; border: 1px solid #d9deeb; background: white; border-radius: 10px; color: #445ab5; text-decoration: none; }
+.refresh:hover { background: #edf0ff; }
+.info { display: flex; gap: 55px; padding: 24px 28px; border-radius: 16px; background: #e8ecfa; margin-bottom: 26px; }
+.info span { display: block; font-size: 13px; color: #69758d; margin-bottom: 8px; }
+.info strong { font-size: 20px; }
+.table-card { background: white; border: 1px solid #e3e7ef; border-radius: 16px; overflow: hidden; }
+.table-heading { padding: 24px 26px; }
+h2 { font-size: 20px; margin: 0 0 8px; }
+.table-heading p { margin: 0; font-size: 13px; color: #7a8596; }
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; }
+th { background: #f8f9fc; color: #748096; font-weight: normal; font-size: 12px; padding: 17px 20px; white-space: nowrap; }
+td { padding: 19px 20px; border-top: 1px solid #eef0f5; }
+th:nth-child(n+3), td:nth-child(n+3) { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+tr:hover td { background: #fafbff; }
+.code { display: inline-block; padding: 7px 9px; background: #eef1fc; color: #5266b3; border-radius: 6px; font-weight: bold; }
+.current { font-weight: bold; }
+.up { color: #b86532; }
+.down { color: #218169; }
+.same { color: #7a8596; }
+footer { text-align: center; font-size: 12px; color: #7a8596; padding-top: 24px; line-height: 1.7; }
+footer a { color: #5266b3; }
+.error { background: white; padding: 30px; border-radius: 16px; border: 1px solid #e3e7ef; }
+@media (max-width: 650px) {
+    .container { padding: 24px 14px; }
+    h1 { font-size: 24px; }
+    .logo { width: 44px; height: 44px; font-size: 26px; border-radius: 12px; }
+    header { gap: 10px; flex-wrap: wrap; }
+    .refresh { padding: 10px 12px; font-size: 13px; }
+    .info { gap: 24px; padding: 20px; flex-wrap: wrap; }
+    .info strong { font-size: 17px; }
+    td, th { padding: 15px; }
+}
